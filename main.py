@@ -9,17 +9,17 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "La Vie Est Belle, kitchen version — a DIY inspired by its public notes only. "
-    "On a kitchen scale weigh: praline 1.8 g, vanilla 1.3 g, tonka bean 0.3 g, "
-    "patchouli 0.2 g, iris 1.0 g, orange blossom 0.5 g, jasmine 0.4 g, pear 0.5 g, "
-    "blackcurrant 0.2 g, perfumer's alcohol (not vodka) 2.8 g; 9.0 g total for a "
-    "10 ml spray bottle. Stage one, base first: dissolve praline, vanilla, tonka "
-    "and patchouli in half the alcohol until clear — patchouli is potent, keep it "
-    "small. Stage two: add iris, orange blossom and jasmine, then pear and "
-    "blackcurrant last, add the rest of the alcohol, cap and shake. Macerate "
-    "2 weeks cool and dark, shaking daily, for a juicy opening over powdery iris "
-    "and warm praline-vanilla. Patch test first: spray a little on your wrist, "
-    "wait 24 hours, and stop if irritation occurs."
+    "La Vie Est Belle, kitchen version, inspired by its public notes only. "
+    "On a kitchen scale weigh: praline 0.6 g, vanilla 0.5 g, tonka bean 0.2 g, "
+    "patchouli 0.2 g, iris 0.4 g, orange blossom 0.2 g, jasmine 0.2 g, pear 0.2 g, "
+    "blackcurrant 0.2 g, perfumer's alcohol (not vodka) 6.3 g; 9.0 g total, "
+    "a ~30% strong EDP for a 10 ml spray bottle. Stage one, base first: "
+    "dissolve praline, vanilla, tonka and patchouli in half the alcohol until "
+    "clear — patchouli is potent, keep it small. Stage two: add iris, orange "
+    "blossom and jasmine, then pear and blackcurrant last, add remaining "
+    "alcohol, cap and shake. Macerate 2 weeks cool and dark, shaking daily, "
+    "for juicy fruit, powdery iris, warm praline-vanilla. Patch test first: "
+    "spray a little on your wrist, wait 24 hours, and stop if irritation occurs."
 )
 
 
